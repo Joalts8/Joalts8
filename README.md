@@ -77,7 +77,7 @@ public static Stings args(main[] void){
 
 * **[Plantillas](https://github.com/Joalts8/AI_Templates)** - Plantillas para el desarrollo con IA con la metodología ODD o SDD. Además de las plantillas, hay una app para crear un proyecto local con las plantillas sin necesidad de hacerlo de forma manual. WIP
 * **[Bancosol](https://github.com/Felisuco092/Bancosol)** - Trabajo de clase para Bancosol para gestión de campañas de recolección de comida. Versiones en html+css+js(incompleta), react, y java+SpringBoot.
-* **[UrbanPulse](https://github.com/Aoex2612/Proyecto-Urbanpulse)** - Trabajo de clase, aplicación Web con Backend en SpringBoot y Frontend en React, donde se notifican incidencias urbanas y se gestionan estas. WIP
+* **[UrbanPulse](https://github.com/Aoex2612/Proyecto-Urbanpulse)** - Trabajo de clase, aplicación Web con Backend en SpringBoot y Frontend en React, donde se notifican incidencias urbanas y se gestionan estas.
 
 ### Otros proyectos
 * **[Trabajo MyD](https://github.com/Joalts8/Trabajo_MyD)** - Trabajo de clase de modelado y diseño de software. Consiste en aplicar distintos patrones de diseño para crear un sistema de información sobre Formula 1.
