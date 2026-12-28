@@ -25,6 +25,11 @@ public static Stings args(main[] void){
 ### Certificados
 - Iniciación al desarrollo con IA. Por Big School y Brais Moure
 
+### 📫 Contacta conmigo
+
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Joalts8)
+[![Email](https://img.shields.io/badge/Correo-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:joalts8@proton.me)
+
 ---
 
 ## 🛠️ Stack & Herramientas
@@ -94,11 +99,3 @@ public static Stings args(main[] void){
 | Racha de Actividad |
 | :---: |
 | ![Racha](https://streak-stats.demolab.com/?user=Joalts8&theme=tokyonight&hide_border=true) |
-
-
----
-
-## 📫 Conecta conmigo
-
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Joalts8)
-[![Email](https://img.shields.io/badge/Correo-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:joalts8@proton.me)
