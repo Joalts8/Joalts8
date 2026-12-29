@@ -28,7 +28,9 @@ public static Stings args(main[] void){
 ### 📫 Contacta conmigo
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Joalts8)
-![Email](https://img.shields.io/badge/joalts8@proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)
+[![Email](https://img.shields.io/badge/joalts8@proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)]()
+
+[Mi CV](https://joalts8.github.io/CV/)
 
 ---
 
